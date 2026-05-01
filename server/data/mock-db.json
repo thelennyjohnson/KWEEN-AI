@@ -1,0 +1,113 @@
+{
+  "styleTags": [
+    "Casual",
+    "Editorial",
+    "Wedding",
+    "Streetwear",
+    "Traditional",
+    "Corporate"
+  ],
+  "models": [
+    {
+      "id": "model-amara",
+      "name": "Amara",
+      "city": "Lagos",
+      "height": "5'10\"",
+      "size": "UK 10",
+      "vibe": "Luxury bridal muse",
+      "image": "https://images.pexels.com/photos/1382734/pexels-photo-1382734.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "id": "model-zuri",
+      "name": "Zuri",
+      "city": "Abuja",
+      "height": "5'8\"",
+      "size": "UK 8",
+      "vibe": "Sharp editorial energy",
+      "image": "https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "id": "model-ife",
+      "name": "Ife",
+      "city": "Accra",
+      "height": "6'0\"",
+      "size": "UK 12",
+      "vibe": "Bold runway presence",
+      "image": "https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    }
+  ],
+  "clothes": [
+    {
+      "id": "cloth-noir-gown",
+      "title": "Noir Column Gown",
+      "price": 129.99,
+      "source": "Mock Atelier",
+      "description": "Minimal black formalwear with a sculpted neckline for evening edits and wedding guest looks.",
+      "style": "Wedding",
+      "image": "https://images.pexels.com/photos/291759/pexels-photo-291759.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "ctaUrl": "https://example.com/shop/noir-column-gown"
+    },
+    {
+      "id": "cloth-ankara-royale",
+      "title": "Ankara Royale Set",
+      "price": 88,
+      "source": "Mock Designer Rack",
+      "description": "Color-rich traditional styling with a modern silhouette and strong texture for cultural looks.",
+      "style": "Traditional",
+      "image": "https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "ctaUrl": "https://example.com/shop/ankara-royale-set"
+    },
+    {
+      "id": "cloth-ivory-suit",
+      "title": "Ivory Power Suit",
+      "price": 149.5,
+      "source": "Mock Capsule",
+      "description": "Soft tailoring for polished corporate fits, campaign mockups, and editorial office wear.",
+      "style": "Corporate",
+      "image": "https://images.pexels.com/photos/3762800/pexels-photo-3762800.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "ctaUrl": "https://example.com/shop/ivory-power-suit"
+    },
+    {
+      "id": "cloth-street-luxe",
+      "title": "Street Luxe Bomber",
+      "price": 96.75,
+      "source": "Mock Marketplace",
+      "description": "Statement outerwear with premium attitude for streetwear and lookbook testing.",
+      "style": "Streetwear",
+      "image": "https://images.pexels.com/photos/6311608/pexels-photo-6311608.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "ctaUrl": "https://example.com/shop/street-luxe-bomber"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "seed-1",
+      "title": "Festival Motion",
+      "description": "Vertex-ready sample look with a bright editorial finish.",
+      "image": "https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "likes": 13,
+      "views": 500,
+      "createdAt": 1714270200000,
+      "featuredProductIds": ["cloth-street-luxe"]
+    },
+    {
+      "id": "seed-2",
+      "title": "Pearl Bridal Edit",
+      "description": "Soft luxury bridal direction for previewing try-on quality.",
+      "image": "https://images.pexels.com/photos/1382734/pexels-photo-1382734.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "likes": 28,
+      "views": 742,
+      "createdAt": 1714270400000,
+      "featuredProductIds": ["cloth-noir-gown"]
+    },
+    {
+      "id": "seed-3",
+      "title": "Night Runway",
+      "description": "Dark glam energy with a clean gallery crop.",
+      "image": "https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "likes": 55,
+      "views": 1200,
+      "createdAt": 1714270600000,
+      "featuredProductIds": ["cloth-ivory-suit", "cloth-ankara-royale"]
+    }
+  ]
+}
